@@ -1,0 +1,74 @@
+[
+{
+  "directory": "/home/lior/src/appMusic/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -I/home/lior/src/appMusic/build/exe_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6/QtMultimedia -isystem /usr/include/x86_64-linux-gnu/qt6/QtNetwork -g -std=gnu++23 -o CMakeFiles/exe.dir/exe_autogen/mocs_compilation.cpp.o -c /home/lior/src/appMusic/build/exe_autogen/mocs_compilation.cpp",
+  "file": "/home/lior/src/appMusic/build/exe_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/exe.dir/exe_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/lior/src/appMusic/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -I/home/lior/src/appMusic/build/exe_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6/QtMultimedia -isystem /usr/include/x86_64-linux-gnu/qt6/QtNetwork -g -std=gnu++23 -o CMakeFiles/exe.dir/main.cpp.o -c /home/lior/src/appMusic/main.cpp",
+  "file": "/home/lior/src/appMusic/main.cpp",
+  "output": "CMakeFiles/exe.dir/main.cpp.o"
+},
+{
+  "directory": "/home/lior/src/appMusic/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -I/home/lior/src/appMusic/build/exe_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6/QtMultimedia -isystem /usr/include/x86_64-linux-gnu/qt6/QtNetwork -g -std=gnu++23 -o CMakeFiles/exe.dir/PlayerWidget.cpp.o -c /home/lior/src/appMusic/PlayerWidget.cpp",
+  "file": "/home/lior/src/appMusic/PlayerWidget.cpp",
+  "output": "CMakeFiles/exe.dir/PlayerWidget.cpp.o"
+},
+{
+  "directory": "/home/lior/src/appMusic/build",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_MULTIMEDIA_LIB -DQT_NETWORK_LIB -DQT_WIDGETS_LIB -I/home/lior/src/appMusic/build/exe_autogen/include -isystem /usr/include/x86_64-linux-gnu/qt6/QtCore -isystem /usr/include/x86_64-linux-gnu/qt6 -isystem /usr/lib/x86_64-linux-gnu/qt6/mkspecs/linux-g++ -isystem /usr/include/x86_64-linux-gnu/qt6/QtGui -isystem /usr/include/x86_64-linux-gnu/qt6/QtWidgets -isystem /usr/include/x86_64-linux-gnu/qt6/QtMultimedia -isystem /usr/include/x86_64-linux-gnu/qt6/QtNetwork -g -std=gnu++23 -o CMakeFiles/exe.dir/MainWindow.cpp.o -c /home/lior/src/appMusic/MainWindow.cpp",
+  "file": "/home/lior/src/appMusic/MainWindow.cpp",
+  "output": "CMakeFiles/exe.dir/MainWindow.cpp.o"
+},
+{
+  "directory": "/home/lior/src/appMusic/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -I/home/lior/src/appMusic/build/_deps/googletest-build/googlemock/gmock_autogen/include -I/home/lior/src/appMusic/build/_deps/googletest-src/googlemock/include -I/home/lior/src/appMusic/build/_deps/googletest-src/googlemock -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googletest/include -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock.dir/gmock_autogen/mocs_compilation.cpp.o -c /home/lior/src/appMusic/build/_deps/googletest-build/googlemock/gmock_autogen/mocs_compilation.cpp",
+  "file": "/home/lior/src/appMusic/build/_deps/googletest-build/googlemock/gmock_autogen/mocs_compilation.cpp",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/gmock_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/lior/src/appMusic/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -I/home/lior/src/appMusic/build/_deps/googletest-build/googlemock/gmock_autogen/include -I/home/lior/src/appMusic/build/_deps/googletest-src/googlemock/include -I/home/lior/src/appMusic/build/_deps/googletest-src/googlemock -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googletest/include -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /home/lior/src/appMusic/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "file": "/home/lior/src/appMusic/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o"
+},
+{
+  "directory": "/home/lior/src/appMusic/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -I/home/lior/src/appMusic/build/_deps/googletest-build/googlemock/gmock_main_autogen/include -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googlemock/include -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googlemock -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googletest/include -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock_main.dir/gmock_main_autogen/mocs_compilation.cpp.o -c /home/lior/src/appMusic/build/_deps/googletest-build/googlemock/gmock_main_autogen/mocs_compilation.cpp",
+  "file": "/home/lior/src/appMusic/build/_deps/googletest-build/googlemock/gmock_main_autogen/mocs_compilation.cpp",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/gmock_main_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/lior/src/appMusic/build/_deps/googletest-build/googlemock",
+  "command": "/usr/bin/c++  -I/home/lior/src/appMusic/build/_deps/googletest-build/googlemock/gmock_main_autogen/include -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googlemock/include -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googlemock -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googletest/include -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /home/lior/src/appMusic/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "file": "/home/lior/src/appMusic/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o"
+},
+{
+  "directory": "/home/lior/src/appMusic/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -I/home/lior/src/appMusic/build/_deps/googletest-build/googletest/gtest_autogen/include -I/home/lior/src/appMusic/build/_deps/googletest-src/googletest/include -I/home/lior/src/appMusic/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest.dir/gtest_autogen/mocs_compilation.cpp.o -c /home/lior/src/appMusic/build/_deps/googletest-build/googletest/gtest_autogen/mocs_compilation.cpp",
+  "file": "/home/lior/src/appMusic/build/_deps/googletest-build/googletest/gtest_autogen/mocs_compilation.cpp",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/gtest_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/lior/src/appMusic/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -I/home/lior/src/appMusic/build/_deps/googletest-build/googletest/gtest_autogen/include -I/home/lior/src/appMusic/build/_deps/googletest-src/googletest/include -I/home/lior/src/appMusic/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /home/lior/src/appMusic/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "file": "/home/lior/src/appMusic/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/home/lior/src/appMusic/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -I/home/lior/src/appMusic/build/_deps/googletest-build/googletest/gtest_main_autogen/include -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googletest/include -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest_main.dir/gtest_main_autogen/mocs_compilation.cpp.o -c /home/lior/src/appMusic/build/_deps/googletest-build/googletest/gtest_main_autogen/mocs_compilation.cpp",
+  "file": "/home/lior/src/appMusic/build/_deps/googletest-build/googletest/gtest_main_autogen/mocs_compilation.cpp",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/gtest_main_autogen/mocs_compilation.cpp.o"
+},
+{
+  "directory": "/home/lior/src/appMusic/build/_deps/googletest-build/googletest",
+  "command": "/usr/bin/c++  -I/home/lior/src/appMusic/build/_deps/googletest-build/googletest/gtest_main_autogen/include -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googletest/include -isystem /home/lior/src/appMusic/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /home/lior/src/appMusic/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "file": "/home/lior/src/appMusic/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+}
+]
