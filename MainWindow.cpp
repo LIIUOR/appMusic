@@ -20,13 +20,15 @@ for (const QAudioDevice &device : audioDevices)
     qDebug() << "Description: " << device.description() << Qt::endl;
     qDebug() << "Is default: " << (device.isDefault() ? "Yes" : "No") << Qt::endl;
 }
-        audioOutput->setVolume(1);
+        audioOutput->setVolume(100);
         QHBoxLayout *HeaderLayout=new QHBoxLayout(this);
         MainLayout->addWidget(playerWidget);
         setCentralWidget(new QWidget);
         centralWidget()->setLayout(MainLayout);
         
-        connect(playerWidget, &PlayerWidget::playClicked, player,&QMediaPlayer::play);
+        connect(playerWidget, &PlayerWidget::playClicked, this,[this](){
+                player->play();
+        });
         connect(playerWidget,&PlayerWidget::pauseClicked, player,&QMediaPlayer::pause);
 
         //connect(playerWidget, &PlayerWidget::nextClicked, this,&MainWindow::onNextTrack);

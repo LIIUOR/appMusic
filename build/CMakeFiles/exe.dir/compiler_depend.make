@@ -351,6 +351,7 @@ exe_autogen/timestamp: /home/lior/src/appMusic/CMakeLists.txt \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/q20utility.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/q23type_traits.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/q23utility.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtCore/qabstractitemmodel.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qalgorithms.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qalloc.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qanystringview.h \
@@ -400,6 +401,7 @@ exe_autogen/timestamp: /home/lior/src/appMusic/CMakeLists.txt \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qlatin1stringview.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qline.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qlist.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtCore/qlocale.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qlogging.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qmalloc.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qmap.h \
@@ -420,6 +422,7 @@ exe_autogen/timestamp: /home/lior/src/appMusic/CMakeLists.txt \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qprocessordetection.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qrect.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qrefcount.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtCore/qregularexpression.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qscopedpointer.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qscopeguard.h \
   /usr/include/x86_64-linux-gnu/qt6/QtCore/qset.h \
@@ -486,6 +489,7 @@ exe_autogen/timestamp: /home/lior/src/appMusic/CMakeLists.txt \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qkeysequence.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qpaintdevice.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qpalette.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtGui/qpen.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qpicture.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qpixelformat.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qpixmap.h \
@@ -493,28 +497,56 @@ exe_autogen/timestamp: /home/lior/src/appMusic/CMakeLists.txt \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qregion.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qrgb.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qrgba64.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtGui/qtextcursor.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qtextdocument.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtGui/qtextformat.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtGui/qtextoption.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qtgui-config.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qtguiexports.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qtguiglobal.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qtransform.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtGui/qvalidator.h \
   /usr/include/x86_64-linux-gnu/qt6/QtGui/qwindowdefs.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/QAudioOutput \
+  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/QMediaPlayer \
+  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qaudio.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qaudiooutput.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qmediaplayer.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qtaudio.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qtmultimedia-config.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qtmultimediaexports.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qtmultimediaglobal.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QBoxLayout \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QComboBox \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QLabel \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QMainWindow \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QPushButton \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QSlider \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QTextEdit \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QVBoxLayout \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QWidget \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractbutton.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractitemdelegate.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractscrollarea.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractslider.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractspinbox.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qboxlayout.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qcombobox.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qframe.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qgridlayout.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qlabel.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qlayout.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qlayoutitem.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qmainwindow.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qpushbutton.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qrubberband.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qsizepolicy.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qslider.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qstyle.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qstyleoption.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtabbar.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtabwidget.h \
+  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtextedit.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtwidgets-config.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtwidgetsexports.h \
   /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtwidgetsglobal.h \
@@ -3211,28 +3243,6 @@ exe_autogen/mocs_compilation.cpp:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h:
 
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtextedit.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtabwidget.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qmainwindow.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractspinbox.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractitemdelegate.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/QVBoxLayout:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/QTextEdit:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/QMainWindow:
-
-/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qtmultimediaexports.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qtmultimedia-config.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qmediaplayer.h:
-
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QApplication:
 
 /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qaudioformat.h:
@@ -3240,26 +3250,6 @@ exe_autogen/mocs_compilation.cpp:
 /usr/lib/x86_64-linux-gnu/libp11-kit.so.0:
 
 /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qaudiodevice.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qaudio.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/QAudioOutput:
-
-/usr/include/x86_64-linux-gnu/qt6/QtGui/qvalidator.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o:
-
-/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qaudiooutput.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtGui/qtextoption.h:
-
-/usr/lib/x86_64-linux-gnu/libpng16.so.16:
-
-/usr/include/x86_64-linux-gnu/qt6/QtCore/qregularexpression.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtCore/qlocale.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtCore/qabstractitemmodel.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/QtLogging:
 
@@ -3288,10 +3278,6 @@ exe_autogen/mocs_compilation.cpp:
 /usr/include/c++/15/bits/unicode.h:
 
 /usr/include/c++/15/bits/monostate.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/QComboBox:
-
-/usr/include/c++/15/bits/elements_of.h:
 
 /usr/share/cmake-4.2/Modules/Platform/Linux-Initialize.cmake:
 
@@ -3479,12 +3465,6 @@ exe_autogen/mocs_compilation.cpp:
 
 /usr/lib/x86_64-linux-gnu/cmake/Qt6Concurrent/Qt6ConcurrentAdditionalTargetInfo.cmake:
 
-/usr/lib/x86_64-linux-gnu/libunistring.so.5:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qstyle.h:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicWindowsHelpers.cmake:
-
 /usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicToolHelpers.cmake:
 
 /usr/lib/x86_64-linux-gnu/libQt6Network.so.6.10.2:
@@ -3521,6 +3501,80 @@ exe_autogen/mocs_compilation.cpp:
 
 /usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicCMakeEarlyPolicyHelpers.cmake:
 
+/usr/share/cmake-4.2/Modules/Compiler/GNU-C.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicAppleHelpers.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicAndroidHelpers.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtFeature.cmake:
+
+/usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/Qt6VersionlessAliasTargets.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/Qt6Targets.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6Network/Qt6NetworkTargets.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/Qt6ConfigVersion.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/Qt6Config.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/FindWrapVulkanHeaders.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/FindWrapOpenGL.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicCMakeHelpers.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/FindWrapAtomic.cmake:
+
+/usr/lib/x86_64-linux-gnu/libicudata.so.78:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicSbomPythonHelpers.cmake:
+
+/usr/lib/gcc/x86_64-linux-gnu/15/include/stdbool.h:
+
+/usr/lib/x86_64-linux-gnu/libmvec.so.1:
+
+/usr/include/x86_64-linux-gnu/sys/types.h:
+
+/usr/lib/x86_64-linux-gnu/libX11.so.6:
+
+/usr/include/x86_64-linux-gnu/sys/single_threaded.h:
+
+/usr/include/x86_64-linux-gnu/sys/select.h:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6Concurrent/Qt6ConcurrentTargets.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicSbomCycloneDXHelpers.cmake:
+
+/usr/include/x86_64-linux-gnu/sys/cdefs.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qwidget.h:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicPluginHelpers.cmake:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtwidgetsglobal.h:
+
+/usr/lib/x86_64-linux-gnu/libselinux.so.1:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtwidgetsexports.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtwidgets-config.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtextedit.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtabwidget.h:
+
+/usr/lib/x86_64-linux-gnu/libunistring.so.5:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicWindowsHelpers.cmake:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qstyle.h:
+
 /usr/include/x86_64-linux-gnu/bits/confname.h:
 
 /usr/include/x86_64-linux-gnu/bits/byteswap.h:
@@ -3540,10 +3594,6 @@ exe_autogen/mocs_compilation.cpp:
 /usr/include/sched.h:
 
 /usr/include/wctype.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtGui/qtextcursor.h:
-
-/usr/include/c++/15/debug/assertions.h:
 
 /usr/include/linux/stddef.h:
 
@@ -3597,15 +3647,15 @@ exe_autogen/mocs_compilation.cpp:
 
 /usr/include/c++/15/tr1/hypergeometric.tcc:
 
-/usr/lib/x86_64-linux-gnu/cmake/Qt6Concurrent/Qt6ConcurrentTargets.cmake:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicSbomCycloneDXHelpers.cmake:
-
-/usr/include/x86_64-linux-gnu/sys/cdefs.h:
-
 /usr/lib/x86_64-linux-gnu/cmake/Qt6Core/Qt6CoreConfig.cmake:
 
 /usr/include/c++/15/tr1/bessel_function.tcc:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6Core/Qt6CoreTargets-none.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/Qt6ConfigVersionImpl.cmake:
+
+/usr/include/c++/15/system_error:
 
 /usr/include/c++/15/string:
 
@@ -3619,9 +3669,9 @@ exe_autogen/mocs_compilation.cpp:
 
 /usr/include/c++/15/sstream:
 
-/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/QMediaPlayer:
+/usr/include/c++/15/bits/elements_of.h:
 
-/usr/include/c++/15/set:
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/QComboBox:
 
 /usr/lib/x86_64-linux-gnu/cmake/Qt6Multimedia/Qt6MultimediaTargets-none.cmake:
 
@@ -3632,10 +3682,6 @@ exe_autogen/mocs_compilation.cpp:
 /usr/include/c++/15/atomic:
 
 /usr/include/c++/15/stdexcept:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/Qt6Config.cmake:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/FindWrapVulkanHeaders.cmake:
 
 /usr/include/c++/15/pstl/execution_defs.h:
 
@@ -3668,10 +3714,6 @@ exe_autogen/mocs_compilation.cpp:
 /usr/lib/x86_64-linux-gnu/libGLdispatch.so.0:
 
 /usr/include/c++/15/locale:
-
-/usr/include/x86_64-linux-gnu/qt6/QtGui/qtextformat.h:
-
-/usr/include/c++/15/istream:
 
 /usr/include/x86_64-linux-gnu/asm/unistd.h:
 
@@ -3727,6 +3769,10 @@ CMakeFiles/4.2.3/CMakeSystem.cmake:
 
 /usr/include/c++/15/cmath:
 
+/usr/include/c++/15/debug/assertions.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtGui/qtextcursor.h:
+
 /usr/lib/x86_64-linux-gnu/libcurl-gnutls.so.4:
 
 /usr/include/linux/close_range.h:
@@ -3741,13 +3787,9 @@ CMakeFiles/4.2.3/CMakeSystem.cmake:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qyieldcpu.h:
 
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/FindWrapOpenGL.cmake:
-
 /usr/include/c++/15/bits/string_view.tcc:
 
 /usr/include/c++/15/tr1/exp_integral.tcc:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtFeature.cmake:
 
 /usr/lib/x86_64-linux-gnu/cmake/Qt6Gui/Qt6GuiVersionlessAliasTargets.cmake:
 
@@ -3762,8 +3804,6 @@ CMakeFiles/4.2.3/CMakeSystem.cmake:
 /usr/include/c++/15/bits/basic_string.tcc:
 
 /usr/include/c++/15/bits/stream_iterator.h:
-
-/usr/include/x86_64-linux-gnu/sys/select.h:
 
 /usr/lib/x86_64-linux-gnu/libgmodule-2.0.so.0:
 
@@ -3785,15 +3825,7 @@ CMakeFiles/exe.dir/MainWindow.cpp.o:
 
 /usr/include/c++/15/bits/ranges_base.h:
 
-/usr/lib/x86_64-linux-gnu/libX11.so.6:
-
-/usr/include/x86_64-linux-gnu/sys/single_threaded.h:
-
 /usr/include/c++/15/ext/type_traits.h:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicCMakeHelpers.cmake:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/FindWrapAtomic.cmake:
 
 /usr/include/c++/15/bits/functional_hash.h:
 
@@ -3869,9 +3901,17 @@ CMakeFiles/exe.dir/exe_autogen/mocs_compilation.cpp.o:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qobject_impl.h:
 
+/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qaudio.h:
+
 /usr/include/c++/15/bits/specfun.h:
 
 /usr/include/c++/15/bits/codecvt.h:
+
+/usr/share/cmake-4.2/Modules/CMakeGenericSystem.cmake:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtFeatureCommon.cmake:
+
+/usr/include/c++/15/bits/std_function.h:
 
 /usr/include/x86_64-linux-gnu/bits/local_lim.h:
 
@@ -3899,6 +3939,10 @@ CMakeFiles/exe.dir/exe_autogen/mocs_compilation.cpp.o:
 
 /usr/include/c++/15/memory:
 
+/usr/lib/gcc/x86_64-linux-gnu/15/include/stdarg.h:
+
+/usr/include/c++/15/bits/stl_iterator.h:
+
 /usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicFindPackageHelpers.cmake:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qminmax.h:
@@ -3918,6 +3962,8 @@ CMakeFiles/exe.dir/exe_autogen/mocs_compilation.cpp.o:
 /usr/include/c++/15/format:
 
 /usr/include/c++/15/bits/stl_numeric.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qmainwindow.h:
 
 /usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicGitHelpers.cmake:
 
@@ -3945,6 +3991,10 @@ CMakeFiles/exe.dir/exe_autogen/mocs_compilation.cpp.o:
 
 /usr/include/x86_64-linux-gnu/qt6/QtGui/qtguiglobal.h:
 
+/usr/lib/x86_64-linux-gnu/libpng16.so.16:
+
+/usr/include/x86_64-linux-gnu/qt6/QtCore/qregularexpression.h:
+
 CMakeFiles/4.2.3/CMakeCXXCompiler.cmake:
 
 /usr/include/c++/15/bits/ios_base.h:
@@ -3961,6 +4011,10 @@ CMakeFiles/4.2.3/CMakeCXXCompiler.cmake:
 
 /usr/include/c++/15/bits/hashtable.h:
 
+/usr/include/x86_64-linux-gnu/sys/syscall.h:
+
+/usr/include/c++/15/bits/align.h:
+
 /usr/include/x86_64-linux-gnu/bits/errno.h:
 
 /usr/include/c++/15/debug/debug.h:
@@ -3969,11 +4023,9 @@ CMakeFiles/4.2.3/CMakeCXXCompiler.cmake:
 
 /usr/include/c++/15/bits/list.tcc:
 
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractscrollarea.h:
+/usr/include/c++/15/istream:
 
-/usr/include/x86_64-linux-gnu/bits/iscanonical.h:
-
-/usr/include/c++/15/tuple:
+/usr/include/x86_64-linux-gnu/qt6/QtGui/qtextformat.h:
 
 /usr/include/c++/15/bits/ranges_util.h:
 
@@ -3984,6 +4036,8 @@ CMakeFiles/4.2.3/CMakeCXXCompiler.cmake:
 /usr/include/x86_64-linux-gnu/bits/fp-logb.h:
 
 /usr/include/c++/15/array:
+
+/usr/include/x86_64-linux-gnu/qt6/QtCore/qabstractitemmodel.h:
 
 /usr/include/c++/15/bits/unordered_set.h:
 
@@ -4101,12 +4155,6 @@ exe_autogen/moc_predefs.h:
 
 /usr/include/c++/15/bits/std_abs.h:
 
-/usr/lib/x86_64-linux-gnu/libQt6Core.so.6.10.2:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qrubberband.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtGui/qfontmetrics.h:
-
 /home/lior/src/appMusic/MainWindow.cpp:
 
 /usr/include/x86_64-linux-gnu/bits/atomic_wide_counter.h:
@@ -4169,6 +4217,8 @@ exe_autogen/moc_predefs.h:
 
 /usr/include/c++/15/bits/iterator_concepts.h:
 
+/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qtmultimedia-config.h:
+
 /usr/include/asm-generic/int-ll64.h:
 
 /usr/include/c++/15/bits/nested_exception.h:
@@ -4180,8 +4230,6 @@ exe_autogen/moc_predefs.h:
 /usr/lib/x86_64-linux-gnu/cmake/Qt6Widgets/Qt6WidgetsAdditionalTargetInfo.cmake:
 
 /usr/include/ctype.h:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicAndroidHelpers.cmake:
 
 /usr/include/c++/15/bits/locale_conv.h:
 
@@ -4207,6 +4255,10 @@ exe_autogen/moc_predefs.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qforeach.h:
 
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/Qt6Dependencies.cmake:
+
+/usr/include/x86_64-linux-gnu/qt6/QtCore/qtconfiginclude.h:
+
 /usr/include/c++/15/bits/locale_facets_nonio.h:
 
 /usr/lib/x86_64-linux-gnu/libbz2.so.1.0:
@@ -4223,11 +4275,11 @@ exe_autogen/moc_predefs.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qeventloop.h:
 
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtabbar.h:
-
 /usr/lib/x86_64-linux-gnu/cmake/Qt6Gui/Qt6GuiConfigVersion.cmake:
 
 /usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicSbomGenerationHelpers.cmake:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtabbar.h:
 
 /usr/include/c++/15/bits/stl_algobase.h:
 
@@ -4295,11 +4347,19 @@ CMakeFiles/4.2.3/CMakeCCompiler.cmake:
 
 /usr/include/c++/15/bits/ranges_uninitialized.h:
 
+/usr/include/x86_64-linux-gnu/qt6/QtCore/qlocale.h:
+
 /usr/lib/x86_64-linux-gnu/cmake/Qt6Network/Qt6NetworkConfigVersion.cmake:
 
 /usr/include/c++/15/type_traits:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qdebug.h:
+
+/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtInstallPaths.cmake:
+
+/usr/include/c++/15/map:
+
+/usr/include/c++/15/bits/refwrap.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtGui/qfontinfo.h:
 
@@ -4314,6 +4374,8 @@ CMakeFiles/4.2.3/CMakeCCompiler.cmake:
 /usr/lib/x86_64-linux-gnu/cmake/Qt6DBus/Qt6DBusConfigVersion.cmake:
 
 /usr/include/c++/15/pstl/glue_numeric_defs.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qmediaplayer.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qlayoutitem.h:
 
@@ -4335,13 +4397,9 @@ CMakeFiles/4.2.3/CMakeCCompiler.cmake:
 
 /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h:
 
-/usr/lib/x86_64-linux-gnu/libicudata.so.78:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicSbomPythonHelpers.cmake:
-
-/usr/lib/gcc/x86_64-linux-gnu/15/include/stdbool.h:
-
 /usr/include/stdio.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/QTextEdit:
 
 /usr/lib/x86_64-linux-gnu/cmake/Qt6CoreTools/Qt6CoreToolsTargets-none.cmake:
 
@@ -4409,6 +4467,8 @@ CMakeFiles/4.2.3/CMakeCCompiler.cmake:
 
 /usr/include/x86_64-linux-gnu/bits/stdlib-float.h:
 
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/QVBoxLayout:
+
 /usr/include/c++/15/ext/aligned_buffer.h:
 
 /usr/include/x86_64-linux-gnu/bits/time64.h:
@@ -4431,6 +4491,8 @@ CMakeFiles/4.2.3/CMakeCCompiler.cmake:
 
 /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h:
 
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/QMainWindow:
+
 /usr/include/math.h:
 
 /usr/share/cmake-4.2/Modules/Internal/CMakeCXXLinkerInformation.cmake:
@@ -4440,12 +4502,6 @@ CMakeFiles/4.2.3/CMakeCCompiler.cmake:
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qabstracteventdispatcher.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qstringconverter.h:
-
-/usr/lib/x86_64-linux-gnu/libatomic.so.1:
-
-/usr/include/x86_64-linux-gnu/qt6/QtGui/qpen.h:
-
-/usr/include/x86_64-linux-gnu/bits/types/clockid_t.h:
 
 /lib/x86_64-linux-gnu/libproxy.so.1:
 
@@ -4481,10 +4537,6 @@ CMakeFiles/4.2.3/CMakeCCompiler.cmake:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qlatin1stringview.h:
 
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicPluginHelpers.cmake:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtwidgetsglobal.h:
-
 /usr/include/x86_64-linux-gnu/bits/types/timer_t.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/wint_t.h:
@@ -4492,6 +4544,12 @@ CMakeFiles/4.2.3/CMakeCCompiler.cmake:
 /usr/include/x86_64-linux-gnu/bits/typesizes.h:
 
 /usr/include/x86_64-linux-gnu/bits/uintn-identity.h:
+
+/usr/include/x86_64-linux-gnu/bits/iscanonical.h:
+
+/usr/include/c++/15/tuple:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractscrollarea.h:
 
 /usr/include/c++/15/bits/uniform_int_dist.h:
 
@@ -4590,12 +4648,6 @@ CMakeFiles/exe.dir/PlayerWidget.cpp.o:
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qtenvironmentvariables.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qatomic_cxx11.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qtaudio.h:
-
-/usr/include/c++/15/utility:
-
-/usr/include/x86_64-linux-gnu/qt6/QtCore/qbytearray.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qiodevicebase.h:
 
@@ -4759,21 +4811,25 @@ CMakeFiles/exe.dir/PlayerWidget.cpp.o:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qtcoreglobal.h:
 
-/usr/lib/x86_64-linux-gnu/libmp3lame.so.0:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qcombobox.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qframe.h:
-
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qtdeprecationdefinitions.h:
 
 /usr/include/c++/15/bits/stl_iterator_base_funcs.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qtextstream.h:
 
+/usr/include/c++/15/set:
+
+/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/QMediaPlayer:
+
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QLabel:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qtmetamacros.h:
+
+/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o:
+
+/usr/include/x86_64-linux-gnu/qt6/QtGui/qtextoption.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qaudiooutput.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qtresource.h:
 
@@ -4809,9 +4865,15 @@ CMakeFiles/exe.dir/PlayerWidget.cpp.o:
 
 /usr/include/x86_64-linux-gnu/qt6/QtGui/qicon.h:
 
-/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qtmultimediaglobal.h:
+/usr/lib/x86_64-linux-gnu/libatomic.so.1:
+
+/usr/include/x86_64-linux-gnu/bits/types/clockid_t.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtGui/qpen.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QPushButton:
+
+/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qtmultimediaglobal.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtGui/qpixelformat.h:
 
@@ -4825,21 +4887,35 @@ CMakeFiles/exe.dir/PlayerWidget.cpp.o:
 
 /usr/include/x86_64-linux-gnu/qt6/QtGui/qtransform.h:
 
-/usr/lib/x86_64-linux-gnu/cmake/Qt6Network/Qt6NetworkTargets.cmake:
+/usr/include/x86_64-linux-gnu/qt6/QtGui/qvalidator.h:
 
-/usr/lib/x86_64-linux-gnu/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake:
+/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/QAudioOutput:
 
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/Qt6ConfigVersion.cmake:
+/usr/include/c++/15/utility:
+
+/usr/include/x86_64-linux-gnu/qt6/QtCore/qbytearray.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qtaudio.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qtmultimediaexports.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QBoxLayout:
 
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QWidget:
 
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractitemdelegate.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qabstractspinbox.h:
+
+/usr/lib/x86_64-linux-gnu/libmp3lame.so.0:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qframe.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qcombobox.h:
+
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qgridlayout.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qlabel.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qwidget.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qlayout.h:
 
@@ -4847,58 +4923,14 @@ CMakeFiles/exe.dir/PlayerWidget.cpp.o:
 
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qpushbutton.h:
 
+/usr/lib/x86_64-linux-gnu/libQt6Core.so.6.10.2:
+
+/usr/include/x86_64-linux-gnu/qt6/QtGui/qfontmetrics.h:
+
+/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qrubberband.h:
+
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qsizepolicy.h:
-
-/usr/lib/x86_64-linux-gnu/libgssapi_krb5.so.2:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/Qt6VersionlessAliasTargets.cmake:
 
 /usr/include/x86_64-linux-gnu/qt6/QtCore/qcontainerinfo.h:
 
 /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qslider.h:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtwidgets-config.h:
-
-/usr/lib/x86_64-linux-gnu/libselinux.so.1:
-
-/usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtwidgetsexports.h:
-
-/usr/include/c++/15/bits/align.h:
-
-/usr/include/x86_64-linux-gnu/sys/syscall.h:
-
-/usr/lib/x86_64-linux-gnu/libmvec.so.1:
-
-/usr/include/x86_64-linux-gnu/sys/types.h:
-
-/usr/include/c++/15/bits/stl_iterator.h:
-
-/usr/lib/gcc/x86_64-linux-gnu/15/include/stdarg.h:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6Core/Qt6CoreTargets-none.cmake:
-
-/usr/include/c++/15/system_error:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/Qt6ConfigVersionImpl.cmake:
-
-/usr/include/x86_64-linux-gnu/qt6/QtCore/qtconfiginclude.h:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/Qt6Dependencies.cmake:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/Qt6Targets.cmake:
-
-/usr/share/cmake-4.2/Modules/CMakeGenericSystem.cmake:
-
-/usr/include/c++/15/bits/std_function.h:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtFeatureCommon.cmake:
-
-/usr/include/c++/15/map:
-
-/usr/include/c++/15/bits/refwrap.h:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtInstallPaths.cmake:
-
-/usr/share/cmake-4.2/Modules/Compiler/GNU-C.cmake:
-
-/usr/lib/x86_64-linux-gnu/cmake/Qt6/QtPublicAppleHelpers.cmake:

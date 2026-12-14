@@ -500,18 +500,18 @@ CMakeFiles/exe.dir/MainWindow.cpp.o: \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qtabbar.h \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qrubberband.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qabstractitemmodel.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qobject.h \
+ /usr/include/x86_64-linux-gnu/qt6/QtCore/qtmetamacros.h \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qwidget.h \
  /home/lior/src/appMusic/PlayerWidget.h \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QWidget \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qwidget.h \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/QBoxLayout \
- /usr/include/x86_64-linux-gnu/qt6/QtCore/qtmetamacros.h \
  /usr/include/x86_64-linux-gnu/qt6/QtWidgets/qboxlayout.h \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/QtLogging \
  /usr/include/x86_64-linux-gnu/qt6/QtCore/qlogging.h \
  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/QMediaDevices \
  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qmediadevices.h \
- /usr/include/c++/15/iostream \
  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/QAudioDevice \
  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qaudiodevice.h \
  /usr/include/x86_64-linux-gnu/qt6/QtMultimedia/qaudioformat.h \
